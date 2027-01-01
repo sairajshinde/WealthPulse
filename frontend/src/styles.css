@@ -1,5 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Roboto+Condensed:wght@400;700&display=swap');
 
+/* Warm Espresso / Coffee / Patisserie Palette: #4F1904, #762C0A, #A75A38, #F0E8DA, #E7B97F */
 * {
   box-sizing: border-box;
 }
@@ -9,8 +10,8 @@ body {
   font-family: 'Quicksand', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: radial-gradient(#303b37, #1a1f1d);
-  color: #e1eeeb;
+  background: radial-gradient(#4f1904, #1f0a03);
+  color: #f0e8da;
   min-height: 100vh;
 }
 
