@@ -1,0 +1,7 @@
+{
+  "outputDirectory": "dist/essentials-practice/browser",
+  "rewrites": [
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
+

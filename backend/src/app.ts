@@ -118,7 +118,8 @@ async function issueSession(user: IUser, res: Response) {
   const refreshToken = jwt.sign({ sub: user.id, jti }, REFRESH_SECRET, { expiresIn: "7d" });
   const expiresAt = new Date(Date.now() + 7 * 86400 * 1000);
   await RefreshTokenModel.create({ userId: user._id, jti, tokenHash: hash(refreshToken), expiresAt });
-  res.cookie(COOKIE, refreshToken, { httpOnly: true, sameSite: "lax", secure: process.env.COOKIE_SECURE === "true", path: "/api/auth", expires: expiresAt });
+  const sameSite = (process.env.COOKIE_SAMESITE as "lax" | "none" | "strict") || "lax";
+  res.cookie(COOKIE, refreshToken, { httpOnly: true, sameSite, secure: sameSite === "none" || process.env.COOKIE_SECURE === "true", path: "/api/auth", expires: expiresAt });
   return { accessToken, user: { id: user.id, name: user.name, email: user.email, role: user.role } };
 }
 
