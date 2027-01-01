@@ -12,7 +12,7 @@
     "backend": {
       "root": "backend",
       "buildCommand": "npm ci --include=dev && npm run build",
-      "entrypoint": "dist/vercel.js"
+      "entrypoint": "src/vercel.ts"
     }
   },
   "rewrites": [
