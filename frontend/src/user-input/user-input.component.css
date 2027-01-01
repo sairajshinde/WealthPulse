@@ -3,8 +3,8 @@ form {
   max-width: 30rem;
   margin: 2rem auto;
   border-radius: 10px;
-  border: 1px solid #a75a38;
-  background: linear-gradient(180deg, #762c0a, #4f1904);
+  border: 1px solid #90844a;
+  background: linear-gradient(180deg, #444f24, #212413);
   box-shadow: 0 8px 24px rgba(0, 0, 0, 0.45);
 }
 
@@ -21,26 +21,26 @@ label {
   font-size: 0.8rem;
   font-weight: bold;
   text-transform: uppercase;
-  color: #e7b97f;
+  color: #b6bbd9;
 }
 
 input {
   width: 100%;
   padding: 0.5rem;
-  border: 1px solid #e7b97f;
+  border: 1px solid #90844a;
   border-radius: 0.375rem;
-  background-color: rgba(31, 10, 3, 0.35);
-  color: #f0e8da;
+  background-color: rgba(18, 35, 17, 0.5);
+  color: #e6e8f2;
   font-size: 1rem;
 }
 
 button {
   width: 100%;
   padding: 0.6rem;
-  border: 1px solid #e7b97f;
+  border: 1px solid #ad8820;
   border-radius: 0.375rem;
-  background-color: #e7b97f;
-  color: #4f1904;
+  background-color: #ad8820;
+  color: #122311;
   font-size: 1rem;
   font-weight: 700;
   text-transform: uppercase;
@@ -49,5 +49,6 @@ button {
 }
 
 button:hover {
-  background-color: #f0e8da;
+  background-color: #b6bbd9;
+  border-color: #b6bbd9;
 }

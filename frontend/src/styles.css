@@ -1,6 +1,6 @@
 @import url('https://fonts.googleapis.com/css2?family=Quicksand:wght@400;700&family=Roboto+Condensed:wght@400;700&display=swap');
 
-/* Warm Espresso / Coffee / Patisserie Palette: #4F1904, #762C0A, #A75A38, #F0E8DA, #E7B97F */
+/* Mist / Harvest / Terrain / Forest / Shadow / Deep Palette: #b6bbd9, #ad8820, #90844a, #444f24, #212413, #122311 */
 * {
   box-sizing: border-box;
 }
@@ -10,8 +10,8 @@ body {
   font-family: 'Quicksand', sans-serif;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
-  background: radial-gradient(#4f1904, #1f0a03);
-  color: #f0e8da;
+  background: radial-gradient(#212413, #122311);
+  color: #b6bbd9;
   min-height: 100vh;
 }
 
